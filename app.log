@@ -1,0 +1,75 @@
+INFO:root:Session ID: string, User Query: What is GreenFields Biotech, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:root:Session ID: string, User Query: What is GreenFields Biotech, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:root:Session ID: string, User Query: When was GreenFields Biotech founded?, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: string, AI Response: I don't know. The provided context does not mention the founding date of GreenFields BioTech.
+INFO:backoff:Backing off send_request(...) for 0.1s (requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Read timed out. (read timeout=15))
+INFO:root:Session ID: eb55986a-6262-40cc-b933-3cd3e785834e, User Query: hi, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: eb55986a-6262-40cc-b933-3cd3e785834e, AI Response: Hi! I'm here to help answer your questions. What would you like to know about GreenFields BioTech?
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, User Query: hi, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, AI Response: Hello! I'm here to help answer your questions. What's on your mind?
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, User Query: What is GreenGrow, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, AI Response: GreenGrow Innovations is a company that specializes in developing sustainable agricultural technologies. It was founded in 2010 by Sarah Chen and Michael Rodriguez, two agricultural engineers with a passion for sustainable farming.
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, User Query: what the all document each about, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, AI Response: The document appears to be about GreenGrow Innovations, a company that develops sustainable agricultural technologies. It discusses the company's history, its breakthrough product, the EcoHarvest System, and its ongoing projects and partnerships.
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, User Query: what is the echwave about, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, AI Response: The EcoHarvest System is a sustainable agricultural technology developed by GreenGrow Innovations. It is a comprehensive system that uses advanced sensors to monitor soil composition, pH levels, and nutrient content, and provides recommendations for optimal fertilizer application, reducing chemical usage and preventing over-fertilization.
+INFO:backoff:Backing off send_request(...) for 0.2s (requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Read timed out. (read timeout=15))
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, User Query: Who founded GreenGrow Innovations?, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, AI Response: GreenGrow Innovations was founded in 2010 by Sarah Chen and Michael Rodriguez, two agricultural engineers with a passion for sustainable farming.
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, User Query: What is the EcoHarvest System and when was it introduced?, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, AI Response: The EcoHarvest System is an integrated solution that combines smart irrigation, soil monitoring, and automated harvesting techniques. It was introduced by GreenGrow Innovations in 2018.
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, User Query: Where is QuantumNext Systems headquartered?, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ee604e20-eb1e-4585-89ad-d7c6b59b508b, AI Response: QuantumNext Systems is headquartered in Bangalore, Karnataka, India.
+INFO:root:Session ID: e7ac2954-12c2-4131-8d39-d85fd24c5b62, User Query: hi, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e7ac2954-12c2-4131-8d39-d85fd24c5b62, AI Response: Hi! How can I help you today? You asked about Entity Linking, and I'd be happy to provide more information.
+INFO:root:Session ID: e7ac2954-12c2-4131-8d39-d85fd24c5b62, User Query: what is thsi document about, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e7ac2954-12c2-4131-8d39-d85fd24c5b62, AI Response: This document appears to be about Information Extraction, specifically highlighting its real-world applications and use cases. It mentions various domains such as Recruitment, Healthcare, and Legal, and explains how Information Extraction can be used to extract structured information from unstructured text.
+INFO:root:Session ID: e7ac2954-12c2-4131-8d39-d85fd24c5b62, User Query: give me a detailed paragraph explanation, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e7ac2954-12c2-4131-8d39-d85fd24c5b62, AI Response: This document is a comprehensive guide to Information Extraction (IE), a crucial Natural Language Processing (NLP) technique that enables the automatic identification and organization of useful information from unstructured text. The document begins by defining the three types of data: structured, semi-structured, and unstructured, highlighting the challenges of working with unstructured data, which is characterized by its lack of fixed structure and difficulty in being directly analyzed by computers. The document then delves into the concept of IE, explaining that it involves the automatic process of identifying and organizing useful information from unstructured text, including named entities, relationships, and other relevant details. The IE process is illustrated through a workflow diagram, which shows the various stages involved, from tokenization and part-of-speech tagging to named entity recognition, entity linking, and relation extraction. The document concludes by emphasizing the importance of IE in various real-world applications, such as converting resumes, legal documents, and medical records into structured data, making it easier to analyze, search, and query.
+INFO:root:Session ID: ffec0996-1a27-46a6-9a00-cb5a9db163d1, User Query: what  is this project about, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ffec0996-1a27-46a6-9a00-cb5a9db163d1, AI Response: This project, LibraRAG, is an intelligent question-answering system that allows an AI assistant to dynamically access, retrieve, and use information from a custom library of user-uploaded documents to provide accurate, context-aware answers.
+INFO:root:Session ID: ffec0996-1a27-46a6-9a00-cb5a9db163d1, User Query: give me a detailed explanation, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ffec0996-1a27-46a6-9a00-cb5a9db163d1, AI Response: LibraRAG is an intelligent, document-based question-answering system that aims to overcome the limitations of traditional language models. These traditional language models can only answer questions based on their pre-existing training data, which can be limited and may not always provide accurate or context-aware answers.
+
+LibraRAG, on the other hand, allows an AI assistant to dynamically access, retrieve, and use information from a custom library of user-uploaded documents to provide accurate, context-aware answers. This is achieved through a modern, two-part architecture consisting of a FastAPI backend and a Streamlit frontend.
+
+The system uses a vector database called ChromaDB to store the document embeddings and perform efficient semantic similarity searches. This allows the system to quickly retrieve relevant documents from the user-uploaded library based on the context of the question being asked.
+
+The system also uses a framework called LangChain to orchestrate the entire RAG (Retrieval-Augmented Generation) pipeline, connecting the retriever, prompts, and LLM (Large Language Model). This enables the system to generate accurate and context-aware answers by combining the retrieved documents with the LLM's ability to generate human-like text.
+
+Additionally, the system provides several key functionalities, including:
+
+* Document Upload: Users can upload various document types, including PDF, DOCX, and TXT files, through the user interface.
+* Conversational Chat: The system supports conversational history, allowing for follow-up questions. It uses a history-aware retriever to understand the context of the ongoing dialogue.
+* Document Management: The interface allows users to view a list of all uploaded documents and delete them as needed.
+
+Overall, LibraRAG is a powerful tool that can be used to provide accurate and context-aware answers to complex questions by leveraging the information contained in a custom library of user-uploaded documents.
+INFO:root:Session ID: 46d1db7f-352a-4cc1-b761-f4e1f236252d, User Query: what is this project about, Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 46d1db7f-352a-4cc1-b761-f4e1f236252d, AI Response: LibraRAG is an intelligent, document-based question-answering system that allows an AI assistant to dynamically access, retrieve, and use information from a custom library of user-uploaded documents to provide accurate, context-aware answers.
+INFO:root:Session ID: c58c2082-ea74-4631-9805-183f07469ca9, User Query: What is the difference between the backend and frontend architecture in the LibraRAG project?", Model: meta-llama/Llama-3-8b-chat-hf
+INFO:httpx:HTTP Request: POST https://api.together.xyz/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: c58c2082-ea74-4631-9805-183f07469ca9, AI Response: The backend architecture in LibraRAG is built with FastAPI, handling core AI logic, document processing, database interactions, and communication with the language model. The frontend architecture is built with Streamlit, providing an intuitive user interface for users to upload documents, manage files, and interact with the chatbot in real-time.
