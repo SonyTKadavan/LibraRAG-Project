@@ -1,6 +1,6 @@
 # LibraRAG: A Conversational RAG Chatbot
 
-![LibraRAG Demo](YOUR_COPIED_GIF_URL_HERE)
+![LibraRAG Demo](https://github.com/SonyTKadavan/LibraRAG-Project/blob/main/LibraRAG%20Demo.gif)
 
 
 This project is a fully functional, production-style conversational AI chatbot built for a 3rd-semester MCA Mini Project. The application, named LibraRAG, allows users to upload their documents and ask questions based on the content, using a Retrieval-Augmented Generation (RAG) architecture. It transforms a static set of documents into an interactive, searchable knowledge base.
