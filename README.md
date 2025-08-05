@@ -1,7 +1,7 @@
 # LibraRAG: A Conversational RAG Chatbot
 
-![LibraRAG GIF](placeholder.png)
-*(Suggestion: Replace `placeholder.png` with a real screenshot of your application)*
+![LibraRAG Demo](placeholder.gif)
+*(Suggestion: Replace `placeholder.gif` with the GIF you created of your application in action.)*
 
 This project is a fully functional, production-style conversational AI chatbot built for a 3rd-semester MCA Mini Project. The application, named LibraRAG, allows users to upload their documents and ask questions based on the content, using a Retrieval-Augmented Generation (RAG) architecture. It transforms a static set of documents into an interactive, searchable knowledge base.
 
@@ -66,4 +66,4 @@ To run this project locally, please follow these steps:
     ```bash
     streamlit run streamlit_app.py
     ```
-    The application will open in your web browser at `http://localhost:8501`.
+    The application will open in your web browser.
